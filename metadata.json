@@ -1,0 +1,7 @@
+{
+  "name": "Live Event Intelligence Agent",
+  "description": "An AI-powered dashboard for Tech Marketing Operations to track and analyze upcoming 2026 industry events using real-time search grounding.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
